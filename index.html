@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IPL 2026 Fan Portal</title>
+
+<!-- Bootstrap CSS -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1><a href="index.html" class="home-link">Indian Premier League (IPL)</a></h1>
+    <p><a href="index.html" class="home-link">Official Fan Portal</a></p>
+    
+</header>
+
+<nav>
+    <div class="logo"><a href="index.html" class="home-link">IPL 2026</a></div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="teams.html">Teams</a>
+        <a href="fixtures.html">Fixtures</a>
+        <a href="points.html">Points</a>
+        <a href="playoffs.html">Playoffs</a>
+        <a href="news.html">News</a>
+        <button id="themeToggle" class="theme-toggle-btn">🌙</button>   
+    </div>
+</nav>
+
+<main>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h2>🏆 IPL 2026 Season</h2>
+    <p>Experience the thrill of T20 cricket like never before.</p>
+    <a href="points.html" class="hero-btn btn btn-warning">View Points Table</a>
+</section>
+
+<!-- QUICK STATS -->
+<section class="quick-stats">
+    <div class="stat-card">
+        <h3>10</h3>
+        <p>Teams</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>74</h3>
+        <p>Total Matches</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>4</h3>
+        <p>Playoff Spots</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>1</h3>
+        <p>Champion</p>
+    </div>
+</section>
+
+<!-- TOP TEAMS -->
+<section class="home-top-teams">
+<h2>🔥 Current Top 4</h2>
+
+<div class="home-teams-grid">
+
+<div class="home-team-card" data-team="CSK">1️⃣ Chennai Super Kings</div>
+<div class="home-team-card" data-team="MI">2️⃣ Mumbai Indians</div>
+<div class="home-team-card" data-team="GT">3️⃣ Gujarat Titans</div>
+<div class="home-team-card" data-team="RCB">4️⃣ Royal Challengers Bangalore</div>
+
+</div>
+</section>
+
+<!-- FAVORITE TEAM SELECTOR-->
+<section class="favorite-team">
+
+<h2>⭐ Choose Your Favourite Team</h2>
+
+<select id="teamSelect">
+<option value="">Select Team</option>
+<option value="CSK">Chennai Super Kings</option>
+<option value="MI">Mumbai Indians</option>
+<option value="RCB">Royal Challengers Bangalore</option>
+<option value="SRH">Sunrisers Hyderabad</option>
+<option value="KKR">Kolkata Knight Riders</option>
+<option value="RR">Rajasthan Royals</option>
+<option value="DC">Delhi Capitals</option>
+<option value="GT">Gujarat Titans</option>
+<option value="LSG">Lucknow Super Giants</option>
+<option value="PBKS">Punjab Kings</option>
+</select>
+
+<button onclick="saveTeam()">Save Team</button>
+
+<p id="favMessage"></p>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+<section class="home-cta">
+    <h2>Stay Updated</h2>
+    <p>Follow standings, match results and playoff drama all season long.</p>
+    <a href="news.html" class="hero-btn btn btn-warning">Latest News</a>
+</section>
+
+
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div>© 2026 IPL Fan Website</div>
+        <div>Not affiliated with official authorities</div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
